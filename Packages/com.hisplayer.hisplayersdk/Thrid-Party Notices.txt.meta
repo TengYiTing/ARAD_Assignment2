@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: e8a48e8682dfca449beab62d440802bd
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 399796
+  packageName: XR Video Player for Android
+  packageVersion: 5.8.2
+  assetPath: Packages/com.hisplayer.hisplayersdk/Thrid-Party Notices.txt
+  uploadId: 979102

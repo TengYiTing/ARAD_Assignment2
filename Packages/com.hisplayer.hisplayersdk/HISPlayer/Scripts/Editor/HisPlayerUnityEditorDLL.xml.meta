@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6592716214e73e540bfc25ec23824f9a
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 399796
+  packageName: XR Video Player for Android
+  packageVersion: 5.8.2
+  assetPath: Packages/com.hisplayer.hisplayersdk/HISPlayer/Scripts/Editor/HisPlayerUnityEditorDLL.xml
+  uploadId: 979102

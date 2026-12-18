@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: bfad2a8aa8b0ff6499d3d58e6d177f49
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 399796
+  packageName: XR Video Player for Android
+  packageVersion: 5.8.2
+  assetPath: Packages/com.hisplayer.hisplayersdk/HISPlayerSDK_XR_Documentation.pdf
+  uploadId: 979102

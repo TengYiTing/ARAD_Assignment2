@@ -1,0 +1,18 @@
+This asset is governed by the Asset Store EULA; however, the following components might be used partly in some of the supported platforms:
+
+AndroidX Media3
+Apache License 2.0
+https://github.com/androidx/media
+
+BouncyCastle
+MIT License
+https://www.bouncycastle.org/
+
+nlohmann/json
+MIT License
+Copyright (c) 2013-2022 Niels Lohmann
+https://github.com/nlohmann/json
+
+Facebook 360 Audio Engine
+Facebook 360 Audio Terms
+https://facebook360.fb.com/spatial-workstation/

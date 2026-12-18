@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5db9e691418d54cb0b8b85df9ea4c3a4
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 399796
+  packageName: XR Video Player for Android
+  packageVersion: 5.8.2
+  assetPath: Packages/com.hisplayer.hisplayersdk/HISPlayer/Resources/RenderTextures/HISPlayer180RenderTexture.renderTexture
+  uploadId: 979102

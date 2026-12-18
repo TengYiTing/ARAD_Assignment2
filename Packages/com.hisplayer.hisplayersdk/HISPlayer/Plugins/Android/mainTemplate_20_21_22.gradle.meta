@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d03f82c9328ee1c41980076b90b00987
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 399796
+  packageName: XR Video Player for Android
+  packageVersion: 5.8.2
+  assetPath: Packages/com.hisplayer.hisplayersdk/HISPlayer/Plugins/Android/mainTemplate_20_21_22.gradle
+  uploadId: 979102
